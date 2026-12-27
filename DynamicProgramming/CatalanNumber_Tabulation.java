@@ -2,7 +2,7 @@ package DynamicProgramming;
 
 public class CatalanNumber_Tabulation {
 
-    public static int catNum(int n) {
+    public static int catNum(int n) {   
 
         // Create Table
         int[] dp = new int[n + 1];
