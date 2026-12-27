@@ -15,7 +15,6 @@ public class CatalanNumber_Tabulation {
                 dp[i] += dp[j] * dp[i - j - 1]; //Ci = Cj * Ci-j-1
             }
         }
-
         return dp[n];
     }
 
